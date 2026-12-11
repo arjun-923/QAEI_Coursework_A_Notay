@@ -54,7 +54,7 @@ class ImpactParameters:
     scc_usd_per_tco2: float = 226.0
 
     # --- Fuel economics (IATA Jet-A1 benchmark) ---
-    jet_fuel_price_usd_per_tonne: float = 1142.02  # Conventional Jet-A1 [USD/t]
+    jet_fuel_price_usd_per_tonne: float = 1152.88  # Conventional Jet-A1 [USD/t]
     fuel_cost_multiplier: float = 1.0              # 1.0 for BAU, 2.0 for SAF
 
     # --- Output currency ---
